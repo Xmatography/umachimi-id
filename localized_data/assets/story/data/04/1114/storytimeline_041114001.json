@@ -53,7 +53,7 @@
         },
         {
             "name": "Ibu Buena",
-            "text": "――Nah, beri salam. Dia adalah Abang Ikazuu yang baru saja pindah \ndi sebelah kita. Bertemanlah dengan baik ya.",
+            "text": "――Nah, beri salam. Dia adalah Abang <username> yang baru saja pindah \ndi sebelah kita. Bertemanlah dengan baik ya.",
             "choice_data_list": [
                 "A....Anu, salam kenal, Buena-chan.",
                 "A....Anu, salam kenal, Buena-chan."
