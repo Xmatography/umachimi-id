@@ -4,13 +4,13 @@
         {
             "text": "(Grrringg …)",
             "choice_data_list": [
-                "Ha..! Ternyata itu Mimpi",
-                "Ha..! Ternyata itu Mimpi"
+                "Ha..! Ternyata itu mimpi",
+                "Ha..! Ternyata itu mimpi"
             ],
             "name": ""
         },
         {
-            "text": "Hari Ini Waktunya Lomba. Lupakan Mimpinya\nDan Langsung Menemui <chrname> Secepatnya.",
+            "text": "Hari ini waktunya lomba. Lupakan mimpinya\ndan langsung menemui <chrname> secepatnya.",
             "name": ""
         }
     ],
