@@ -15,8 +15,23 @@
     },
     {
       "path": "assets/an_texture_sets/as_uMeshParam_fl_announce_supportcard00/tx_uTex_fl_announce_supportcard00_0.diff.png",
-      "hash": "9a859a136c5410e3e078242a441441c2f3b7669cff6f5a6e9e90a674cef9ad36",
-      "size": 450413
+      "hash": "779f97efbd3938b08c248620d1db7dc2b62b289d7722cb305b9d0367011f145f",
+      "size": 271530
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_challengematch_racestart00/tx_uTex_fl_challengematch_racestart00_0.diff.png",
+      "hash": "ca3d00d4882888eeddd311cf498f2261640fc4590670c77c1b071f53edd6d21c",
+      "size": 57106
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_challengematch_result_factor00/tx_uTex_fl_challengematch_result_factor00_0.diff.png",
+      "hash": "286851b625a83ad1eea764e010565fb6934d5b394024d0d4085458753b1d1a2e",
+      "size": 53339
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_challengematch_top_gaugemax00/tx_uTex_fl_challengematch_top_gaugemax00_0.diff.png",
+      "hash": "1ab4d85beb36db71808bf0d4f3517f89bf42da45a136ad5fec2d1a50ada295dd",
+      "size": 258742
     },
     {
       "path": "assets/an_texture_sets/as_uMeshParam_fl_champions_notice_round00/tx_uTex_fl_champions_notice_round00_0.diff.png",
@@ -1160,8 +1175,23 @@
     },
     {
       "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_venus_header_turncounter00/tx_uTex_fl_singlemode_venus_header_turncounter00_0.diff.png",
-      "hash": "a556caf83da45d16b2bfe0e12a8bdd60c4aae6a0a38b1decfeb02b5157e50fc4",
-      "size": 9257
+      "hash": "b0aa9092f74e96e6d60453d3387fa0db1d0ae9ec0d09ee6591a2ddc58e397c07",
+      "size": 10514
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_venus_next_target00/tx_uTex_fl_singlemode_venus_next_target00_0.diff.png",
+      "hash": "99a6cac4f7b4fe065649ecdf3e4857425dee9b9fbf76d7354e88d60a9333cfbc",
+      "size": 112155
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_venus_sectionstart00/tx_uTex_fl_singlemode_venus_sectionstart00_0.diff.png",
+      "hash": "006d692328f785a32a85f1a8476ea72760ee007cd4ff823b3d638fb077929042",
+      "size": 44472
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_venus_spirittree00/tx_uTex_fl_singlemode_venus_spirittree00_0.diff.png",
+      "hash": "bc3764724e3051ba2bb84b2552ae0b7f33c00c17cf63895580ed3597d2f51501",
+      "size": 25049
     },
     {
       "path": "assets/an_texture_sets/as_uMeshParam_fl_team_icon_winconfirm00/tx_uTex_fl_team_icon_winconfirm00_0.diff.png",
@@ -1195,7 +1225,7 @@
     },
     {
       "path": "assets/atlas/campaign/campaign.json",
-      "hash": "b7b97f3a8002eda0a5c597ac8c1fe47987be3d89c65c17151dcf9af12cd0855f",
+      "hash": "5ef05da452eb5076ac426060fcbb9f245230b40c0fdb872e666b7e8ad6b41509",
       "size": 166
     },
     {
@@ -1205,7 +1235,7 @@
     },
     {
       "path": "assets/atlas/challengematch/challengematch.json",
-      "hash": "ec68afef58d7eb66958d784f00213a20aa2b7342b1449a0cdc6595331e15d294",
+      "hash": "d7005f9689a0a17e17d1115f93e70032fa1a1231cff22355dba8a785b2139b18",
       "size": 166
     },
     {
@@ -1235,7 +1265,7 @@
     },
     {
       "path": "assets/atlas/directory/directory.json",
-      "hash": "127499c684787c4d273b9d8cbcc2124a6214df36c9ebcbf102e28003f1fa4a3f",
+      "hash": "d564fa3230b0e6854f1c5bc3ffc58a60314685ff60504ab9b93e2e2565760771",
       "size": 166
     },
     {
@@ -1275,7 +1305,7 @@
     },
     {
       "path": "assets/atlas/home/home.json",
-      "hash": "e782b134aa4e1cbabde3de7e4088b79556bee917c17b876385c11a13950e5726",
+      "hash": "6ef9097f870d3ca62dbd79d64177a49205b00cc8f5a53d3055f0e9902c501450",
       "size": 166
     },
     {
@@ -1285,7 +1315,7 @@
     },
     {
       "path": "assets/atlas/mission/mission.json",
-      "hash": "4da1e5aa54099ca8194f8f73a339869a24d453b1b5476ca9040c2947f2c74f48",
+      "hash": "0ec130c7e7e5565e300111a223868e563246b2bf42940c78da447f166dcd3b43",
       "size": 166
     },
     {
@@ -1295,7 +1325,7 @@
     },
     {
       "path": "assets/atlas/photostudio/photostudio.json",
-      "hash": "bb0e702d18e3a0aeb6694ed122b5746e4dcebfe3d7f1b1094f45206824703403",
+      "hash": "b6f952d3715159e39f3d62c8ffae1c9c442369850b749584c82ee6ccb79a7304",
       "size": 166
     },
     {
@@ -1330,7 +1360,7 @@
     },
     {
       "path": "assets/atlas/raceorder/raceorder.json",
-      "hash": "1c9a57cff67b0a7fb1fcb2f596601b54f786567f3d304a341d0560922547891f",
+      "hash": "7a9d9e1dd80fe700dfe413c214644754af04583f1d7168f7424ae1a5262d9d06",
       "size": 166
     },
     {
@@ -1345,7 +1375,7 @@
     },
     {
       "path": "assets/atlas/roommatch/roommatch.json",
-      "hash": "04ce0fb2e9190d335ab63739598beae90552919a4e21207c535f6ed02306455b",
+      "hash": "942182b447f07c74a9221dd3c8d6b05fd93460b3565ff1e953f05d34b90062df",
       "size": 166
     },
     {
@@ -1365,7 +1395,7 @@
     },
     {
       "path": "assets/atlas/single/single.json",
-      "hash": "b6702d06015a0e9b52f15e3e8ab3dd468646c2216ee55d9b74a3502d719a6eb9",
+      "hash": "baf977d32f4f983dc956df09dd68064987703bf5caa41e5992b3ee40f1dd8a48",
       "size": 166
     },
     {
@@ -1415,7 +1445,7 @@
     },
     {
       "path": "assets/atlas/singlemodescenariolegend/singlemodescenariolegend.json",
-      "hash": "0a16bba8e48cdde765f368277620887a1b7d8fe45ea069304e36e2dae51c4e16",
+      "hash": "5f0228615eb7fdc2704c37baed17287008f5f048b9edd670967ceac0aa812bcf",
       "size": 166
     },
     {
@@ -1465,7 +1495,7 @@
     },
     {
       "path": "assets/atlas/singlemodescenariopioneerfacilityicon/singlemodescenariopioneerfacilityicon.json",
-      "hash": "c7c9d6e047aeab4a488ea9d2ce995c4211e3089cbcdd5166a6fcbf82350127bb",
+      "hash": "b74813f049ef406e95e248d170f2402cd1d45e76dc3aa918507394a31173f5dc",
       "size": 166
     },
     {
@@ -1485,7 +1515,7 @@
     },
     {
       "path": "assets/atlas/singlemodescenariosport/singlemodescenariosport.json",
-      "hash": "bfd1ce9c3b190184d97be3ce5432018c3cc02ec6b4018ace3176ae32b44e4f05",
+      "hash": "fb74edade999857eef790a57d83aa60a30923af3b25b06d4a46141921d910722",
       "size": 166
     },
     {
@@ -1495,13 +1525,13 @@
     },
     {
       "path": "assets/atlas/singlemodescenarioteamrace/singlemodescenarioteamrace.json",
-      "hash": "8d89a587faa0df908fce068ac26725c45fbbc9ab598be85a192ee02933523d15",
+      "hash": "8f64223079a2cb221d4bbf65519f00b2e068b42bd8a951a6860d41071fac43e5",
       "size": 166
     },
     {
       "path": "assets/atlas/singlemodescenariovenus/singlemodescenariovenus.diff.png",
-      "hash": "76119b1e6b1e282808286fd723fe198ebbf899047346359813a6cf3c72fd3583",
-      "size": 143755
+      "hash": "4ab7cd6cbc9956251b6e2313b43b725599dcf94e81658883795fcb40ec47ca40",
+      "size": 98208
     },
     {
       "path": "assets/atlas/singlemodescenariovenus/singlemodescenariovenus.json",
@@ -1535,7 +1565,7 @@
     },
     {
       "path": "assets/atlas/storyevent/storyevent.json",
-      "hash": "495e79a30603c7cb0f3ec98851bb1b97282d022defccb464a306006664a82705",
+      "hash": "fbfa9e26903bbb084b95d011fbd112107951b62df5bcb0fb38cc665ec2dd185f",
       "size": 166
     },
     {
@@ -1545,7 +1575,7 @@
     },
     {
       "path": "assets/atlas/teambuilding/teambuilding.json",
-      "hash": "d0bbc8cae34537ff9319533d8a6a361acf86c2364d4c9168dac94f718fc8290a",
+      "hash": "e47dd9653e133c076dcb49d23a56f133e55231d6bdd01f09cb5cf5f924331017",
       "size": 166
     },
     {
@@ -1565,7 +1595,7 @@
     },
     {
       "path": "assets/atlas/trainingreport/trainingreport.json",
-      "hash": "0154b50f59a3bdcb13e4de40aba734d7e116e73931df048515b2d71ae8476a07",
+      "hash": "1f9bdbae1565e40eb0123e34c0a866c760fc085e4a517e9e470c1a5f9bd05bfb",
       "size": 166
     },
     {
@@ -1575,7 +1605,7 @@
     },
     {
       "path": "assets/atlas/transferevent/transferevent.json",
-      "hash": "1e681af6288764f9a0df3022e7b5fc64643e41ce4823664f7c0d0a1cd9bda3b2",
+      "hash": "46cba64af8747d474713cee49929568fb2e53a2bee64ae0db4aa35a3dd5d05c1",
       "size": 166
     },
     {
@@ -1585,7 +1615,7 @@
     },
     {
       "path": "assets/atlas/umamusume/umamusume.json",
-      "hash": "9b93f5fdabaa1908a7d4c2fb7124ec16fc8ae553406f72ac27031089b40ddce3",
+      "hash": "eff7c94bb0293ec0bbe002d8f13bb3eb2137e368bb38c4bd0aad4156604a143b",
       "size": 166
     },
     {
@@ -1595,7 +1625,7 @@
     },
     {
       "path": "assets/atlas/walking/walking.json",
-      "hash": "a35aaf8626b4fc4fe9efd360d8a073a69ae24e7db0ba67d4afd4cd160d00c9e8",
+      "hash": "cfc651bb39cad9e9224efe6711b3e64c35aea7aeff34ce775cf8e6c5fc05a15c",
       "size": 166
     },
     {
@@ -12224,6 +12254,176 @@
       "size": 220933
     },
     {
+      "path": "assets/textures/outgame/stamp/100001.diff.png",
+      "hash": "4422577157fca2ba4ffb8d056ffe8730244737e88aeda181f726583d07bff418",
+      "size": 8701
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100002.diff.png",
+      "hash": "7f0741b9aa76f886a8a51897861e30dc5ebc120d1f70af6536f1191dff8ede25",
+      "size": 8378
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100006.diff.png",
+      "hash": "e911d6da689813d8c9313ee3719a028f613df8de4cf398ddd440275f6437e3f7",
+      "size": 12810
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100008.diff.png",
+      "hash": "78afae8321e375ef45a55750ed7a7705e62596b04e37860da06ca5947ae68076",
+      "size": 6477
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100009.diff.png",
+      "hash": "780eabf7d2c32fbe29faabd80e84ed8f32489239f27ced363a88ddfaace4dcca",
+      "size": 18487
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100010.diff.png",
+      "hash": "5dcb14314faa12d6a4d2384d9d04c9b266d94e070a35d8b921ff0dece4fb64b7",
+      "size": 11015
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100012.diff.png",
+      "hash": "5fb94509b9cd148081eb0b3589260c85c2c1cc60059696cd9889ef85193718ca",
+      "size": 4888
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100014.diff.png",
+      "hash": "e7c3ad009086d5706b4ddcc82fefa3ed0866d398cdfccbefbfe0e20c01afd153",
+      "size": 9081
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100015.diff.png",
+      "hash": "a4bdfdcbae5308ba0e2506f93460b01b090e72eafa3e96edc9419ae72c712607",
+      "size": 35834
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100016.diff.png",
+      "hash": "72a9a99abfc0cf7c679adae9085c43290b67a43ec6685422077d3a0218687169",
+      "size": 10438
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100018.diff.png",
+      "hash": "4d21906162bda2cd7a0622768e43a7de880d9bb40ef80ed1671b1bf7f82e89d8",
+      "size": 10932
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100019.diff.png",
+      "hash": "6bb31541e6784d17954ab56696dc505c39aaa19a3600a41f7f1510b4bede3558",
+      "size": 36448
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100021.diff.png",
+      "hash": "b33b0c54d6ecfbb2ea62f00aba6c54362594376f211b260b71c8656ae030b387",
+      "size": 19164
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100022.diff.png",
+      "hash": "d11ef426580aa527e3d239719fa02a6ee1319c138d109d9c3f68b94d6aafb079",
+      "size": 9214
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100023.diff.png",
+      "hash": "a57602758889f6206fa269fe1a4d1a47a69cc56d76ac3d7eff828ff262c857d2",
+      "size": 32332
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100024.diff.png",
+      "hash": "d6e9bea88a75306d71023f2999f9a0226ab140079d2f53b079f0d51bea8e95de",
+      "size": 19739
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100025.diff.png",
+      "hash": "e29b92fffdb386009f37126b36de8b3a1d693761a25d649f08c7cbcc6989f42a",
+      "size": 24244
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100026.diff.png",
+      "hash": "be5e44a77be4a58a07d23b55cacc57ae270237cacd3453b89cd455f7dcc87de0",
+      "size": 13356
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100027.diff.png",
+      "hash": "8c667403f784df537829ba2ae9e66174e00284aa171a145e28fa516e2200a874",
+      "size": 8997
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100028.diff.png",
+      "hash": "3d92eda6dbee3ee14e623a56ac28ed853de3cce5b8adf55a6c018bfb2939af7a",
+      "size": 9437
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100029.diff.png",
+      "hash": "cdb4f852dccad25ff1ad68b86050a14ffdb008f6097e33ade2dc8108d7b0478a",
+      "size": 41804
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100030.diff.png",
+      "hash": "ea54d75d34c59b6bc869a03ba7fa5e6615bb895c1592c9b988907cccbfc19ed4",
+      "size": 7495
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100031.diff.png",
+      "hash": "59393a5f5e1c0d83e0460211e54786e90f6976bb46eb58a8a15bac83008c4f63",
+      "size": 19607
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100032.diff.png",
+      "hash": "171d499220a937801578ff1c29b2e1c50e1dac645088d04df4b2076edd15b14e",
+      "size": 26642
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100034.diff.png",
+      "hash": "0302ff4ed0829cb04181d3ad18425ea9d83559673a047e2a39a7d49971d79108",
+      "size": 12263
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100035.diff.png",
+      "hash": "4a839efdb214ddd93ad72f644e3daefa565000c6208820b6b76f569a1c1e953b",
+      "size": 41364
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100036.diff.png",
+      "hash": "57cfe31d7d184c9eea02a6ac342156a4cf32106da1aa341941a29f20f0cb031d",
+      "size": 11121
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100037.diff.png",
+      "hash": "2705c345413be08e58e45c99ee7643aa9ed98656ab7e8578ad1786161c56d3f8",
+      "size": 40747
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100038.diff.png",
+      "hash": "74badb3053d94aa9ebb07381b6e0efa56d91dcedd6dfa89119b551e8f2bed5d3",
+      "size": 14503
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100039.diff.png",
+      "hash": "35da20ce312d213c02d996779a9dc438fa2f89b7433b72106af444d1e96528eb",
+      "size": 32597
+    },
+    {
+      "path": "assets/textures/outgame/stamp/100040.diff.png",
+      "hash": "ad9b13df15e852c945410db302ba0c388b45787ca0ccb3486c2af0ab23699ed1",
+      "size": 11657
+    },
+    {
+      "path": "assets/textures/outgame/stamp/200001.diff.png",
+      "hash": "8036625eaaf487e27449fd047bb6d3fc2b6e94b91f7f7f4fefcbbf120ceedf07",
+      "size": 27022
+    },
+    {
+      "path": "assets/textures/outgame/stamp/200002.diff.png",
+      "hash": "d46e38a398bd6855cb8916775e6cc4b616a98cbced14b88ec9a7ed46d48f6491",
+      "size": 14448
+    },
+    {
+      "path": "assets/textures/outgame/stamp/200003.diff.png",
+      "hash": "ab79a15675c0c9f4b76727fb883c05a65af4422b38872139601dd9c53f8940ea",
+      "size": 14620
+    },
+    {
       "path": "assets/textures/outgame/tutorial/tutorial_prologue_text_01.png",
       "hash": "6603356b4f0a9f11b24051d859bcd16781dbad1f263a35ea0d364d056f4829e6",
       "size": 40557
@@ -18185,7 +18385,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/arc/pf_fl_singlemode_arc_header_turncounter00.json",
-      "hash": "e62e2928e02b6ab72fe8d9658fe4bddf259206a6e2257f7cbaec11cf525d0891",
+      "hash": "232cee4640a7f3dfe8031b1ca7ba1e0ff2ff4dde1dbe314faabf70579470ba39",
       "size": 2168
     },
     {
@@ -18220,7 +18420,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/breeders/pf_fl_singlemode_breeders_header_turncounter00.json",
-      "hash": "227d4a5bf041ef02bd607618c2f9652cdb19fcb8d2fc158d561e26659eae226c",
+      "hash": "ef964b7258f11a433a9d9c940d659dc9f75209865509efdd97e8e22a71ca023c",
       "size": 1341
     },
     {
@@ -18340,7 +18540,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/cook/pf_fl_singlemode_cook_header_turncounter00.json",
-      "hash": "800316f408f899b32c7a4e07f9120ffc7f972c643fc37988701d9c06ce9fff40",
+      "hash": "a5241a1e0e4aa81da17ca2b7336b3e85da91985b0aea5af74e09d1d210245c24",
       "size": 2465
     },
     {
@@ -18415,7 +18615,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/free/pf_fl_singlemode_free_header_turncounter00.json",
-      "hash": "099de2b883f76a583850813b5baf6ac4711ddda5a110ae61930610f952b61b70",
+      "hash": "502eab4ba788dad7b038eaf7fab1182026cb4080ba02be474c6959b3d1298011",
       "size": 771
     },
     {
@@ -18445,7 +18645,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/legend/pf_fl_singlemode_legend_header_turncounter00.json",
-      "hash": "b8024d746ecb46779ab1228ce5f1f370c988bc7930e3e5a07a8dd40a23322013",
+      "hash": "314a68ba339eeb549d721457b97057e8fdb2af99e936727fdfaaef6b6d910566",
       "size": 166
     },
     {
@@ -18455,7 +18655,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/live/pf_fl_singlemode_live_header_turncounter00.json",
-      "hash": "34a5567e9f2cec09cb943345df0b7260e595a053357acbd04bc3846710646b0d",
+      "hash": "3c47fe353c2fd6f146fa9cc09657e9d86f7826b9d7204a85b43cc84990c4e21c",
       "size": 2166
     },
     {
@@ -18485,7 +18685,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/mecha/pf_fl_singlemode_mecha_header_turncounter00.json",
-      "hash": "e546f25a5e37192e7f84294291a32f5c8aa13d5330da24a8fe56e0edc09f0b8b",
+      "hash": "858e210e13b2be8c4090ed47a73a05c3c7b0a19aaabcebd4ffb5416c2f3330e7",
       "size": 2169
     },
     {
@@ -18605,7 +18805,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/onsen/pf_fl_singlemode_onsen_header_turncounter00.json",
-      "hash": "df94d4ebb5f97f3f745a0670ce78b74ad8e0eef7bdba1cc4d76e9def18f92b4a",
+      "hash": "436563eb7d3f6b7b65cf7680265662b65678ff69e84617cc235fc961c3a91520",
       "size": 1520
     },
     {
@@ -18920,7 +19120,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/pioneer/pf_fl_singlemode_pioneer_header_turncounter00.json",
-      "hash": "fe0a1bbeffb887c7538c4324f635930d9d702a3077aadc02b7fd456e1414f0e3",
+      "hash": "dbe00a763e9e62a6c6863e0e84437d26f8476d45546edcb91c8514c633f22340",
       "size": 1528
     },
     {
@@ -19100,7 +19300,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/sport/pf_fl_singlemode_sport_header_turncounter00.json",
-      "hash": "6e65901fa911c657a2ae231134d1358e25f36a258c7d691352054003051d3377",
+      "hash": "12904d9a32ea1a8ff29694b2edda3d2d874611dd7b278649b63f8d2aa8e8355d",
       "size": 2170
     },
     {
@@ -19175,7 +19375,7 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/teamrace/pf_fl_singlemode_teamrace_header_turncounter00.json",
-      "hash": "1f8a7e271d5fb8f2d0dd13220a9777c7deaa04770b669cd9dca5925acaeb2bfe",
+      "hash": "1c5077c964e132d325d88ff7ceac56e17acda3d00e12acdf327618bc1a694a0a",
       "size": 2168
     },
     {
@@ -19190,8 +19390,23 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/venus/pf_fl_singlemode_venus_header_turncounter00.json",
-      "hash": "c1e877b2d2f5356343bc1873da7edbb5d31ec420dd6884b942d0c45ebe3f528a",
+      "hash": "82235720382da9239831f0dc809b0ad36f6d87d8650828a9036a40fe081839e8",
       "size": 3212
+    },
+    {
+      "path": "assets/uianimation/flash/singlemode/venus/pf_fl_singlemode_venus_next_target00.json",
+      "hash": "9146ae443d92ebad01debe0df4ae08e2fe93fdf338c24fdc10ce9ba874e24a9a",
+      "size": 166
+    },
+    {
+      "path": "assets/uianimation/flash/singlemode/venus/pf_fl_singlemode_venus_sectionstart00.json",
+      "hash": "45797929bcfa55f77c14beebbace03a43a5798ebb4ce27c51381c1a196edfcf9",
+      "size": 166
+    },
+    {
+      "path": "assets/uianimation/flash/singlemode/venus/pf_fl_singlemode_venus_spirittree00.json",
+      "hash": "59af84d7133098ede47326db2dd4adb21b7299d2a249d69e01c9b6438658df1d",
+      "size": 166
     },
     {
       "path": "assets/uianimation/flash/teamstadium/pf_fl_team_icon_winconfirm00.json",
