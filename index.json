@@ -19445,7 +19445,7 @@
     },
     {
       "path": "hashed_dict.json",
-      "hash": "93fa5fa724add2e2ecd76edeb1389deaf04256e454620628a527b8d22fd731e2",
+      "hash": "a6dde2f10d3598008fd59f661b2745a83fa4791e2b42eeb4deac0895305063e4",
       "size": 21967
     },
     {
@@ -19470,8 +19470,8 @@
     },
     {
       "path": "localize_dict.json",
-      "hash": "95dde89ed057099a04f7499039dd3fa0c80e5889c9c819cb408527d52f9b36cb",
-      "size": 487318
+      "hash": "626e32fffee370fa5790cc9868f1c1f58ba1b4aad34a2097d45f319ffe15382d",
+      "size": 487252
     },
     {
       "path": "race_jikkyo_comment_dict.json",
@@ -19485,8 +19485,8 @@
     },
     {
       "path": "text_data_dict.json",
-      "hash": "a80ded67fb11e5d7c70432d0400098d5ecc0035c9184489759799dba88f07486",
-      "size": 3768856
+      "hash": "abffac782414b5665a162dd9b1a6dc650911f4a74b39377b506c18b75b8599ea",
+      "size": 3768806
     },
     {
       "path": "text_settings.json",
